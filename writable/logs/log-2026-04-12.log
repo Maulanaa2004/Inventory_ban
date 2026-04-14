@@ -1,0 +1,459 @@
+ERROR - 2026-04-12 04:19:16 --> Table 'db_ban.driver' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `driver`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `driver`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `driver`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `driver`', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\driver.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Driver->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Driver))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 04:19:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ban.driver' doesn't exist
+[Method: GET, Route: driver]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `driver`', [], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\driver.php(12): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Driver->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Driver))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 04:19:16 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ban.driver' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `driver`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `driver`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `driver`', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\driver.php(12): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Driver->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Driver))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 04:19:16 --> [Caused by] mysqli_sql_exception: Table 'db_ban.driver' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `driver`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `driver`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `driver`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `driver`', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\driver.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Driver->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Driver))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+ERROR - 2026-04-12 06:31:10 --> Can't create table `db_ban`.`stok_ban` (errno: 150 "Foreign key constraint is incorrectly formed")
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('CREATE TABLE `stok_ban` (
+	`id_stok` INT(5) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nomor_seri` VARCHAR(100) NOT NULL UNIQUE,
+	`id_jenis` INT(5) UNSIGNED NOT NULL,
+	`id_merk` INT(5) UNSIGNED NOT NULL,
+	`id_ukuran` INT(5) UNSIGNED NOT NULL,
+	`kondisi` ENUM(\'Baru\',\'Refurbish\',\'Rusak\') NOT NULL DEFAULT \'Baru\',
+	`tanggal_masuk` DATE NOT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_stok_ban` PRIMARY KEY(`id_stok`),
+	CONSTRAINT `stok_ban_id_jenis_foreign` FOREIGN KEY (`id_jenis`) REFERENCES `jenis_ban`(`id_jenis`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_merk_foreign` FOREIGN KEY (`id_merk`) REFERENCES `merk_ban`(`id_merk`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_ukuran_foreign` FOREIGN KEY (`id_ukuran`) REFERENCES `ukuran_ban`(`id_ukuran`) ON DELETE CASCADE ON UPDATE CASCADE
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `stok_ban` (
+	`id_stok` INT(5) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nomor_seri` VARCHAR(100) NOT NULL UNIQUE,
+	`id_jenis` INT(5) UNSIGNED NOT NULL,
+	`id_merk` INT(5) UNSIGNED NOT NULL,
+	`id_ukuran` INT(5) UNSIGNED NOT NULL,
+	`kondisi` ENUM(\'Baru\',\'Refurbish\',\'Rusak\') NOT NULL DEFAULT \'Baru\',
+	`tanggal_masuk` DATE NOT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_stok_ban` PRIMARY KEY(`id_stok`),
+	CONSTRAINT `stok_ban_id_jenis_foreign` FOREIGN KEY (`id_jenis`) REFERENCES `jenis_ban`(`id_jenis`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_merk_foreign` FOREIGN KEY (`id_merk`) REFERENCES `merk_ban`(`id_merk`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_ukuran_foreign` FOREIGN KEY (`id_ukuran`) REFERENCES `ukuran_ban`(`id_ukuran`) ON DELETE CASCADE ON UPDATE CASCADE
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `stok_ban` (
+	`id_stok` INT(5) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nomor_seri` VARCHAR(100) NOT NULL UNIQUE,
+	`id_jenis` INT(5) UNSIGNED NOT NULL,
+	`id_merk` INT(5) UNSIGNED NOT NULL,
+	`id_ukuran` INT(5) UNSIGNED NOT NULL,
+	`kondisi` ENUM(\'Baru\',\'Refurbish\',\'Rusak\') NOT NULL DEFAULT \'Baru\',
+	`tanggal_masuk` DATE NOT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_stok_ban` PRIMARY KEY(`id_stok`),
+	CONSTRAINT `stok_ban_id_jenis_foreign` FOREIGN KEY (`id_jenis`) REFERENCES `jenis_ban`(`id_jenis`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_merk_foreign` FOREIGN KEY (`id_merk`) REFERENCES `merk_ban`(`id_merk`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_ukuran_foreign` FOREIGN KEY (`id_ukuran`) REFERENCES `ukuran_ban`(`id_ukuran`) ON DELETE CASCADE ON UPDATE CASCADE
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 4 SYSTEMPATH\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `stok_ban` (
+	`id_stok` INT(5) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`nomor_seri` VARCHAR(100) NOT NULL UNIQUE,
+	`id_jenis` INT(5) UNSIGNED NOT NULL,
+	`id_merk` INT(5) UNSIGNED NOT NULL,
+	`id_ukuran` INT(5) UNSIGNED NOT NULL,
+	`kondisi` ENUM(\'Baru\',\'Refurbish\',\'Rusak\') NOT NULL DEFAULT \'Baru\',
+	`tanggal_masuk` DATE NOT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_stok_ban` PRIMARY KEY(`id_stok`),
+	CONSTRAINT `stok_ban_id_jenis_foreign` FOREIGN KEY (`id_jenis`) REFERENCES `jenis_ban`(`id_jenis`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_merk_foreign` FOREIGN KEY (`id_merk`) REFERENCES `merk_ban`(`id_merk`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `stok_ban_id_ukuran_foreign` FOREIGN KEY (`id_ukuran`) REFERENCES `ukuran_ban`(`id_ukuran`) ON DELETE CASCADE ON UPDATE CASCADE
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 5 APPPATH\Database\Migrations\2026-04-12-000002_CreateStokBanTable.php(59): CodeIgniter\Database\Forge->createTable('stok_ban')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(1014): App\Database\Migrations\CreateStokBanTable->up()
+ 7 SYSTEMPATH\Database\MigrationRunner.php(202): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+ 8 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 9 SYSTEMPATH\CLI\SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+10 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+11 SYSTEMPATH\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run([])
+12 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+13 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-04-12 06:33:09 --> Unknown column 'ukuran_ban.ukuran' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\StokBanModel.php(35): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:33:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ukuran_ban.ukuran' in 'field list'
+[Method: GET, Route: stok-ban]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\StokBanModel.php(35): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:33:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ukuran_ban.ukuran' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\StokBanModel.php(35): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:33:09 --> [Caused by] mysqli_sql_exception: Unknown column 'ukuran_ban.ukuran' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\StokBanModel.php(35): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+ERROR - 2026-04-12 06:34:15 --> Unknown column 'ukuran_ban.ukuran' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 5 APPPATH\Models\StokBanModel.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:34:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ukuran_ban.ukuran' in 'field list'
+[Method: GET, Route: stok-ban]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 2 APPPATH\Models\StokBanModel.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:34:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ukuran_ban.ukuran' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 4 APPPATH\Models\StokBanModel.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:34:15 --> [Caused by] mysqli_sql_exception: Unknown column 'ukuran_ban.ukuran' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `stok_ban`.*, `jenis_ban`.`nama_jenis`, `merk_ban`.`nama_merk`, `ukuran_ban`.`ukuran`
+FROM `stok_ban`
+JOIN `jenis_ban` ON `jenis_ban`.`id_jenis` = `stok_ban`.`id_jenis`
+JOIN `merk_ban` ON `merk_ban`.`id_merk` = `stok_ban`.`id_merk`
+JOIN `ukuran_ban` ON `ukuran_ban`.`id_ukuran` = `stok_ban`.`id_ukuran`', [], false)
+ 5 APPPATH\Models\StokBanModel.php(21): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\StokBan.php(18): App\Models\StokBanModel->getDataWithRelation()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:48:58 --> ErrorException: Undefined array key "ukuran"
+[Method: GET, Route: stok-ban/tambah]
+in APPPATH\Views\stok_ban\tambah.php on line 51.
+ 1 APPPATH\Views\stok_ban\tambah.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ukuran"', 'C:\\xampp\\htdocs\\inventory_ban\\app\\Views\\stok_ban\\tambah.php', 51)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\inventory_ban\\app\\Views\\stok_ban\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('stok_ban/tambah', [], true)
+ 5 APPPATH\Controllers\StokBan.php(35): view('stok_ban/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 06:50:54 --> ErrorException: Undefined array key "ukuran"
+[Method: GET, Route: stok-ban/tambah]
+in APPPATH\Views\stok_ban\tambah.php on line 51.
+ 1 APPPATH\Views\stok_ban\tambah.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ukuran"', 'C:\\xampp\\htdocs\\inventory_ban\\app\\Views\\stok_ban\\tambah.php', 51)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\inventory_ban\\app\\Views\\stok_ban\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('stok_ban/tambah', [], true)
+ 5 APPPATH\Controllers\StokBan.php(35): view('stok_ban/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 13:33:16 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: stok-ban]
+in APPPATH\Models\StokBanModel.php on line 14.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\inventory_ban\\app\\Models\\StokBanModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StokBanModel')
+ 3 APPPATH\Controllers\StokBan.php(14): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StokBanModel')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 13:38:24 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: POST, Route: stok-ban/simpan]
+in APPPATH\Models\StokBanModel.php on line 14.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\inventory_ban\\app\\Models\\StokBanModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StokBanModel')
+ 3 APPPATH\Controllers\StokBan.php(40): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StokBanModel')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->simpan()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 17:03:57 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: stok-ban]
+in APPPATH\Models\StokBanModel.php on line 14.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\inventory_ban\\app\\Models\\StokBanModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StokBanModel')
+ 3 APPPATH\Controllers\StokBan.php(14): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StokBanModel')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 17:04:01 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: stok-ban]
+in APPPATH\Models\StokBanModel.php on line 14.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\inventory_ban\\app\\Models\\StokBanModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StokBanModel')
+ 3 APPPATH\Controllers\StokBan.php(14): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StokBanModel')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
+CRITICAL - 2026-04-12 17:04:21 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: POST, Route: stok-ban/simpan]
+in APPPATH\Models\StokBanModel.php on line 14.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\inventory_ban\\app\\Models\\StokBanModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StokBanModel')
+ 3 APPPATH\Controllers\StokBan.php(40): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StokBanModel')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StokBan->simpan()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StokBan))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\inventory_ban\\public\\index.php')
